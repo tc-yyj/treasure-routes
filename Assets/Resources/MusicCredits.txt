@@ -1,0 +1,42 @@
+珍宝航线 · 背景音乐与结算短乐鸣谢
+版本：P0.15.0
+来源核验及下载日期：2026-09-23
+
+背景音乐
+
+Music: The Medieval Banquet by Shane Ivers - https://www.silvermansound.com
+© 2016 Shane Ivers
+用途：主界面、序章、航海图、港口及战后搜取。
+作品页：https://www.silvermansound.com/free-music/the-medieval-banquet
+原始文件：https://www.silvermansound.com/wp-content/uploads/the-medieval-banquet.mp3
+
+Music: The Buccaneer's Haul by Shane Ivers - https://www.silvermansound.com
+© 2016 Shane Ivers
+用途：普通海战、海战试航。
+作品页：https://www.silvermansound.com/free-music/the-buccaneers-haul
+原始文件：https://www.silvermansound.com/wp-content/uploads/the-buccaneers-haul.mp3
+
+Music: The Kraken's Pursuit by Shane Ivers - https://www.silvermansound.com
+© 2026 Shane Ivers
+用途：珍宝船队决战。
+作品页：https://www.silvermansound.com/free-music/the-krakens-pursuit
+原始文件：https://www.silvermansound.com/wp-content/uploads/the-krakens-pursuit.mp3
+
+上述三首作品采用 Creative Commons Attribution 4.0 International（CC BY 4.0）授权。
+授权链接：https://creativecommons.org/licenses/by/4.0/
+法律文本：https://creativecommons.org/licenses/by/4.0/legalcode
+本游戏保留曲名、作者、作品链接和授权信息。作者未参与或背书本游戏。
+处理说明：统一音量、缩短尾部近静音、首尾40毫秒淡化、格式转换与游戏内循环及渐变过渡。
+原始音频及来源页面保留于作品集项目的 04_素材来源与授权/BGM。
+
+胜利 / 失败短乐
+Music Jingles by Kenney Vleugels (Kenney.nl)
+作品页：https://kenney.nl/assets/music-jingles
+作者：https://kenney.nl/
+授权：Creative Commons Zero（CC0 1.0）
+授权链接：https://creativecommons.org/publicdomain/zero/1.0/
+胜利：Audio/Pizzicato jingles/jingles_PIZZI03.ogg，游戏文件名 victory.ogg。
+失败：Audio/Pizzicato jingles/jingles_PIZZI07.ogg，游戏文件名 defeat.ogg。
+处理说明：文件重命名及游戏内音量控制，原始声音内容未编辑。
+
+游戏内入口：主界面或航海图、海战顶部的“声音设置”。

@@ -1,0 +1,1198 @@
+{
+  "date": "2026-11-10",
+  "project": "珍宝航线",
+  "tag": "p0.15-local-baseline-20261110",
+  "runtime_tested_this_session": false,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 213,
+      "sha256": "ccc093c46ea220316084bfeca9c74334b99eac8badc3c0ecb60d7d4ed1ffaefa"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 598,
+      "sha256": "c969397cbbea63581a271f76643a0703d5728847002513b3f2d0c7488d6bfb60"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1500,
+      "sha256": "db07b12859485a92a65d0f420fee163e5ced879cd46e74dbdabd463f457581a8"
+    },
+    {
+      "path": "V2_COMBAT_PORT.md",
+      "bytes": 5451,
+      "sha256": "d0200bf75bbcaccb4f7e897e3bdbc181887aba4f30c1039494bd0ea599827b74"
+    },
+    {
+      "path": "V2移植记录.md",
+      "bytes": 3695,
+      "sha256": "ad9662029c84ae9b189a0f1e21cbb62b51a6aa27ab59e730d75aeb539c728da2"
+    },
+    {
+      "path": "地图与美术来源.md",
+      "bytes": 1550,
+      "sha256": "d79b8a5362262b226932357bff52b5e983c95bfefa586c818a4ccbf1eda43a9b"
+    },
+    {
+      "path": "Assets/Editor.meta",
+      "bytes": 172,
+      "sha256": "1d982ff4f902b3690bdfed076832ac31ac802f2365ccd81cb860c67cf6e957f9"
+    },
+    {
+      "path": "Assets/Resources.meta",
+      "bytes": 172,
+      "sha256": "3b3bc522222dfc19db30c5724fb04d8909692799ced21eb58c4e276b0ef3dc14"
+    },
+    {
+      "path": "Assets/Scenes.meta",
+      "bytes": 172,
+      "sha256": "d1278a13780f81501c1c98378e7f2b2c2dd8cb5b6de155e1010d721c40bffa89"
+    },
+    {
+      "path": "Assets/Scripts.meta",
+      "bytes": 172,
+      "sha256": "34b573c2e0d77add11909e8d053abd4a4f44251f2d684aca4b892eaa821f61b8"
+    },
+    {
+      "path": "Assets/Editor/BattleClockVerification.cs",
+      "bytes": 8719,
+      "sha256": "88e389afb20f9f87390555e8358fa5d73dcaac169a1147def9d0ed92d2ea3fe4"
+    },
+    {
+      "path": "Assets/Editor/BattleClockVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "8e4988b5aacc6c48f165b5015bcf38e0ff3fd855041ee16b0590d8cb6b65df97"
+    },
+    {
+      "path": "Assets/Editor/BattleSpaceVerification.cs",
+      "bytes": 7413,
+      "sha256": "691fade661b842c28a96b74c8a6f28b834e8cf14587028dc2068dc34d21858f8"
+    },
+    {
+      "path": "Assets/Editor/BattleSpaceVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "cedc0d4de5ea28d3930434a0fe269f678e6a7d824d3b860cb49cf8f947a1ae87"
+    },
+    {
+      "path": "Assets/Editor/CampaignFlowVerification.cs",
+      "bytes": 23511,
+      "sha256": "744211f10900b89f7c87d3f2291cb2847984582cc37e8696cabebe3f74d7fc8f"
+    },
+    {
+      "path": "Assets/Editor/CampaignFlowVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "0c462bb60110a5724d80876677a4894b3805fe47212180a59c621084bcbe06d2"
+    },
+    {
+      "path": "Assets/Editor/CampaignSaveVerification.cs",
+      "bytes": 27655,
+      "sha256": "ad4afab27c8d57aceb25ba058e5b8a98ba71735148e3857655c9ad6c04b558f6"
+    },
+    {
+      "path": "Assets/Editor/CampaignSaveVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "ce0ef0f947868882b03cb9a7e707224c29c7b0eb9fafc5030cbf37bd46061faf"
+    },
+    {
+      "path": "Assets/Editor/CombatPolishVerification.cs",
+      "bytes": 9203,
+      "sha256": "d6f8f065e0f2b78adf606a31f84e98d4fa5ae16d98145bc72d83f34a209e7521"
+    },
+    {
+      "path": "Assets/Editor/CombatPolishVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "0d6d70beed829880a18dba93f2ac6392a32e53df10d68b37ddff2ad13ab2de80"
+    },
+    {
+      "path": "Assets/Editor/FirstBattleLessonVerification.cs",
+      "bytes": 1381,
+      "sha256": "1214006efb1e2c50a36c22f635058f7b65f13481af08864dceeb3ff1f74bf936"
+    },
+    {
+      "path": "Assets/Editor/FirstBattleLessonVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "25ee8776006daea4fe21c74039b5a2dd3daea9718edca1d4124ad069f6ddbdfd"
+    },
+    {
+      "path": "Assets/Editor/FleetBattleVerification.cs",
+      "bytes": 10091,
+      "sha256": "b0dfe8985e3b9a80aacb74e248ec6136c02f3afd1942cfcc5ebff141020a0db4"
+    },
+    {
+      "path": "Assets/Editor/FleetBattleVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "74a3932854a2a1edfb720abd64749be73540cc89d3821aae1f408121a1eae019"
+    },
+    {
+      "path": "Assets/Editor/GrowthVerification.cs",
+      "bytes": 19887,
+      "sha256": "3e184776647ac21a859f794c80faf099ef2cd4e4000414842c4ef84bbca94c61"
+    },
+    {
+      "path": "Assets/Editor/GrowthVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "c67fe9e89d4fec846294ff3fc77e59719bdb40d118f8bbbd52fd4a99ec630002"
+    },
+    {
+      "path": "Assets/Editor/HullGeometryVerification.cs",
+      "bytes": 13208,
+      "sha256": "cf1c9727085782ab2873f6cde37ef23dce425f3467438464e64b9c63b4dee29a"
+    },
+    {
+      "path": "Assets/Editor/HullGeometryVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "2d467ba536796b800778bcd6cb19a2db85cdc769de674cea772bbaac8ea2d322"
+    },
+    {
+      "path": "Assets/Editor/ManualSaveSlotsVerification.cs",
+      "bytes": 6541,
+      "sha256": "0927f901d231847d599a567d521110383ed8011e6b80998d4fa2f8140031671e"
+    },
+    {
+      "path": "Assets/Editor/ManualSaveSlotsVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "e5389454f855e5d35855a147e49b28187b393424a31694349f968ecf77cab86d"
+    },
+    {
+      "path": "Assets/Editor/MerchantPatrolVerification.cs",
+      "bytes": 11593,
+      "sha256": "8271fb278c9799dffec5f0b16df4d0749aac83fc66c09abc3a4e892eb2b853b4"
+    },
+    {
+      "path": "Assets/Editor/MerchantPatrolVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "65e76e5c41bbb0ee1cdba19091adf52f93c3658f82905fad6285f65facdc3a6d"
+    },
+    {
+      "path": "Assets/Editor/MultiMerchantPatrolVerification.cs",
+      "bytes": 7739,
+      "sha256": "aca452a93496d11a47b8086e427a250c43bfc027a38b905ca04608536f76a81b"
+    },
+    {
+      "path": "Assets/Editor/MultiMerchantPatrolVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "0afb415831d5533671f7cb068563a1905d070776e339de0f129b791892beb7ea"
+    },
+    {
+      "path": "Assets/Editor/PioneerVerification.cs",
+      "bytes": 12773,
+      "sha256": "96360254d32e74e4b92a758fdf6ad8d785c82703e35dfce674325e914455e1d4"
+    },
+    {
+      "path": "Assets/Editor/PioneerVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "0c63af49f0bd3333c1bf0fb3544fca0a85396f5c213c6b15f45e1efe95313adf"
+    },
+    {
+      "path": "Assets/Editor/PostBattleLootVerification.cs",
+      "bytes": 5330,
+      "sha256": "bb3bc6f8380daade27935eb9bcd5859789da382303a70e99ce503c3c43940ee4"
+    },
+    {
+      "path": "Assets/Editor/PostBattleLootVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "6fd756e216a7e651633db1ed907d254459ff1dd8e2af6fa697c1f8664a0c245a"
+    },
+    {
+      "path": "Assets/Editor/PrototypeBuild.cs",
+      "bytes": 14742,
+      "sha256": "8e2dfd715f3fda928ee4e8a5491382488cafd2d5be04d46e395d8a5006bffd01"
+    },
+    {
+      "path": "Assets/Editor/PrototypeBuild.cs.meta",
+      "bytes": 243,
+      "sha256": "4c6cc30bbb59db834ce3ad6ef6a6af7799bcb45033cb61285cf317e8c3b9ddd9"
+    },
+    {
+      "path": "Assets/Editor/ScenarioVariationVerification.cs",
+      "bytes": 7299,
+      "sha256": "df43c3e6c8b923b22f2a1b6a7a72e533ab09a0505f4465e99504a8de60e989df"
+    },
+    {
+      "path": "Assets/Editor/ScenarioVariationVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "ce1f9fce35ec94e50f835499e2e58f953df0d0b994f93b2e0ebb45f00484a99c"
+    },
+    {
+      "path": "Assets/Editor/SeaTerrainVerification.cs",
+      "bytes": 3102,
+      "sha256": "67000e6cbd5d2fc5b72fdbe3c2767bcf9e5fe7079f5df6824ba4016e0758cb7b"
+    },
+    {
+      "path": "Assets/Editor/SeaTerrainVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "d752eb18f741f9a8cb51ee38b22a9513d016ac2e4037d7ecc47c004d80f48754"
+    },
+    {
+      "path": "Assets/Editor/SectorCombatVerification.cs",
+      "bytes": 12253,
+      "sha256": "a76af8a0942efbc2e977e217d7d62e06d5c7088fa3c9ed5b367b874cd75fa49f"
+    },
+    {
+      "path": "Assets/Editor/SectorCombatVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "d45aa8eea53c43519c541d6ec8af4843db34e33bb35f771e3eaab3ad4421d613"
+    },
+    {
+      "path": "Assets/Editor/ShipArtAudit.cs",
+      "bytes": 545,
+      "sha256": "75f89de5d607773757ed73d81ee57af6c4a2afd2eb418bf7a0310d73c6d666fc"
+    },
+    {
+      "path": "Assets/Editor/ShipArtAudit.cs.meta",
+      "bytes": 243,
+      "sha256": "dc2ce29c6f27feaf350e7e26d81a7c4881e422563832dd3f5c99c3bc1489cad5"
+    },
+    {
+      "path": "Assets/Editor/V2CombatVerification.cs",
+      "bytes": 13734,
+      "sha256": "22b8d3490b3d2f772f33f5423d47cf62fe71eebf06d6f095cd599966cf9751e6"
+    },
+    {
+      "path": "Assets/Editor/V2CombatVerification.cs.meta",
+      "bytes": 243,
+      "sha256": "4de80321765f6d3bf9ea61ec0cb32d1ad8fffe09b48a509aad1c6d11af93304d"
+    },
+    {
+      "path": "Assets/Resources/Charts.meta",
+      "bytes": 172,
+      "sha256": "a43401959d1d85e75dbdcc13a2dbda6ca1e535cf20645897861078cefd3e443d"
+    },
+    {
+      "path": "Assets/Resources/Chinese.otf",
+      "bytes": 16437364,
+      "sha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b"
+    },
+    {
+      "path": "Assets/Resources/Chinese.otf.meta",
+      "bytes": 481,
+      "sha256": "477425d2b5cef0f7f3e5f0b25b1e7a92233adb3910c9db6aa6fadbe8b191887a"
+    },
+    {
+      "path": "Assets/Resources/Cover.meta",
+      "bytes": 172,
+      "sha256": "92836374538c7a6dbb81d6b181e0986ac5e8eb722be2814c2d0ee91ccdf71844"
+    },
+    {
+      "path": "Assets/Resources/MusicCredits.txt",
+      "bytes": 2177,
+      "sha256": "89da56234522b7607981d3bf2208b0e7cb09aa332def2315eae8d2d995ba9dc6"
+    },
+    {
+      "path": "Assets/Resources/MusicCredits.txt.meta",
+      "bytes": 158,
+      "sha256": "6ad8f3fc736f2d148d92219d5159b8f0f66a4a012baf2b28c452b44dce4dfe9e"
+    },
+    {
+      "path": "Assets/Resources/NavalAudio.meta",
+      "bytes": 172,
+      "sha256": "843cea9a562c1cbdff9d4bde9cbf9f3ec9718e087045d00e9453ee843a2791b5"
+    },
+    {
+      "path": "Assets/Resources/NavalHullOverlay.shader",
+      "bytes": 2257,
+      "sha256": "4eda6b4cf064f730d763e53f4a1990f0feb50eff38470b2f05b834af23727fea"
+    },
+    {
+      "path": "Assets/Resources/NavalHullOverlay.shader.meta",
+      "bytes": 204,
+      "sha256": "0ea6604bb0c973989c41dcd6ab3a4bab4ea56303fcf7550dd4d8ae8a99c40c32"
+    },
+    {
+      "path": "Assets/Resources/NavalMusic.meta",
+      "bytes": 172,
+      "sha256": "110f8175b3930ed2212fdb5c44ee6424a5b106f661f27ecada79e84202a8e94b"
+    },
+    {
+      "path": "Assets/Resources/NavalOverlay.shader",
+      "bytes": 720,
+      "sha256": "b2ba573d8527362b7e8aad34e52ee15752b17cd2b5ead834950a8939aaf3ea13"
+    },
+    {
+      "path": "Assets/Resources/NavalOverlay.shader.meta",
+      "bytes": 204,
+      "sha256": "679b72c2dc456eef23138db2851d8964ea831383aed547a522f46bfbd37dca99"
+    },
+    {
+      "path": "Assets/Resources/NavalV2Fx.meta",
+      "bytes": 172,
+      "sha256": "feac2c4b44728751569e2968e4e64155b8334c80e3dc2dc545721e8a63cb4f37"
+    },
+    {
+      "path": "Assets/Resources/OFL.txt",
+      "bytes": 4301,
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
+    },
+    {
+      "path": "Assets/Resources/OFL.txt.meta",
+      "bytes": 158,
+      "sha256": "4a028b20bb1e79286a83fb22086475f029dfb338f2d78a2fefe655309a150f2d"
+    },
+    {
+      "path": "Assets/Resources/Ships.meta",
+      "bytes": 172,
+      "sha256": "76f62418d936736f827f988e3f88588f3cd60c580ff87c48d50c13fee90da046"
+    },
+    {
+      "path": "Assets/Resources/Charts/Atlantic1601.jpg",
+      "bytes": 7976057,
+      "sha256": "a27df68973dd922bdfc2d762bc0d8b956832c83fddcc19ea0ed971151d56ec8c"
+    },
+    {
+      "path": "Assets/Resources/Charts/Atlantic1601.jpg.meta",
+      "bytes": 2946,
+      "sha256": "c961aef1b8510b34669f240428542625d10a6120dda508d3fe35adc9320e8e03"
+    },
+    {
+      "path": "Assets/Resources/Cover/GalleonSketch1600.png",
+      "bytes": 3195689,
+      "sha256": "9fa54bf38ee65c5347bd608b341c78beade3d52d9eb695f02828e6a0c7645509"
+    },
+    {
+      "path": "Assets/Resources/Cover/GalleonSketch1600.png.meta",
+      "bytes": 2946,
+      "sha256": "9adf23c5d2d3ef6b9b306d686b261a7c1f5a3a2d49a31719cf6356815c0977fa"
+    },
+    {
+      "path": "Assets/Resources/NavalAudio/Cannon_Fire_01.wav",
+      "bytes": 110294,
+      "sha256": "9219de4ec473b65231de0d21cec1090c32d33f5fc262f1e37607a80714693d12"
+    },
+    {
+      "path": "Assets/Resources/NavalAudio/Cannon_Fire_01.wav.meta",
+      "bytes": 485,
+      "sha256": "3c3cae4b48dabfbdb26203b53c27be64312406fdd0ba4e6ccb0ca7f07d1adde7"
+    },
+    {
+      "path": "Assets/Resources/NavalAudio/Hull_Hit.wav",
+      "bytes": 66194,
+      "sha256": "62636e6a3d1007164805197e059a79b987a6029ca95e72f3f758c87a37147c21"
+    },
+    {
+      "path": "Assets/Resources/NavalAudio/Hull_Hit.wav.meta",
+      "bytes": 485,
+      "sha256": "ef599a5e34fb2a8af398d829b4effd8e8f398c825d7cddb9b75403b802d26421"
+    },
+    {
+      "path": "Assets/Resources/NavalAudio/Ship_Sink.wav",
+      "bytes": 282284,
+      "sha256": "5c5398db10de0bed5dfa4f2fca6cf67a96b346bb55e887a3b6d8afc25d772b2e"
+    },
+    {
+      "path": "Assets/Resources/NavalAudio/Ship_Sink.wav.meta",
+      "bytes": 485,
+      "sha256": "5b7ddfd9516e66ec0fdf0a2b7e4d9656d90be7aabf6f2be1a762cb81aa8f9b55"
+    },
+    {
+      "path": "Assets/Resources/NavalMusic/defeat.ogg",
+      "bytes": 19137,
+      "sha256": "91870588924e0e498c6eb8d4f4ccf8595c9e7dc51fb553797b551062e642ce7c"
+    },
+    {
+      "path": "Assets/Resources/NavalMusic/defeat.ogg.meta",
+      "bytes": 487,
+      "sha256": "116bf68d9221510bf72039e00a6d8f6247bf9faf786ac6d071f442d36274da69"
+    },
+    {
+      "path": "Assets/Resources/NavalMusic/the-buccaneers-haul.wav",
+      "bytes": 28500984,
+      "sha256": "9495316993693c74307b6875efab21eef5fb197f1c2fa65c28f39e1f2cd95336"
+    },
+    {
+      "path": "Assets/Resources/NavalMusic/the-buccaneers-haul.wav.meta",
+      "bytes": 487,
+      "sha256": "d4b03cf0b05ec1371e57a5f5d1aaaa57caf02e4a69f9a000bd4469b21c2cf078"
+    },
+    {
+      "path": "Assets/Resources/NavalMusic/the-krakens-pursuit.wav",
+      "bytes": 23305500,
+      "sha256": "75e08029bf2a46137e9e791a1c696c1b26303f033d9fa08e156d1d381c218304"
+    },
+    {
+      "path": "Assets/Resources/NavalMusic/the-krakens-pursuit.wav.meta",
+      "bytes": 487,
+      "sha256": "e074751d39de30f31204c1783e682ccf265998cd0e77b812e0028dbfb4a46bbc"
+    },
+    {
+      "path": "Assets/Resources/NavalMusic/the-medieval-banquet.wav",
+      "bytes": 19420496,
+      "sha256": "727dbd683023e5002d60c68f8255bbc3b6c03224a7cfe11bce387ba4300c24a6"
+    },
+    {
+      "path": "Assets/Resources/NavalMusic/the-medieval-banquet.wav.meta",
+      "bytes": 487,
+      "sha256": "ed9cf7810b1a67cbf25f2158e563b0733bae3c8a2712e9034ba03cf76cca2f92"
+    },
+    {
+      "path": "Assets/Resources/NavalMusic/victory.ogg",
+      "bytes": 16981,
+      "sha256": "88da900ec74a79fb845f2dcf2068383998833a9ee1b87a23f074924781af5700"
+    },
+    {
+      "path": "Assets/Resources/NavalMusic/victory.ogg.meta",
+      "bytes": 487,
+      "sha256": "cdf62d3c55950560ab6bc62b74a4095ffd94969d87ccfadbd88a1972964bb25f"
+    },
+    {
+      "path": "Assets/Resources/NavalV2Fx/CannonBall.png",
+      "bytes": 143586,
+      "sha256": "513dc69d651802c5a1565a834c79677871e2a7cb9a22d459cacce4d3bebafdd2"
+    },
+    {
+      "path": "Assets/Resources/NavalV2Fx/CannonBall.png.meta",
+      "bytes": 2946,
+      "sha256": "0171deeead5c016337fd785d37e7bc0d2e533fa96a3d6c221f5203509e3bc642"
+    },
+    {
+      "path": "Assets/Resources/NavalV2Fx/Cannon_MuzzleFlash.png",
+      "bytes": 243515,
+      "sha256": "21460b8fb4202ec328aa0215eb557f9fda18ed0abe290c467e69404813d35316"
+    },
+    {
+      "path": "Assets/Resources/NavalV2Fx/Cannon_MuzzleFlash.png.meta",
+      "bytes": 2946,
+      "sha256": "a20a3f426181a7299724dab7d00d91efc3dcc9a0c29eb83ab96d15f972403a8d"
+    },
+    {
+      "path": "Assets/Resources/NavalV2Fx/DamageHole.png",
+      "bytes": 228062,
+      "sha256": "77a1555bb1f3628bf766208b4ce620f8c67edc358307de799d53f79853de0857"
+    },
+    {
+      "path": "Assets/Resources/NavalV2Fx/DamageHole.png.meta",
+      "bytes": 2946,
+      "sha256": "d727e2984e458c0f43ac8168e79e7943607bb2be46a021e42d757d5dc82495f9"
+    },
+    {
+      "path": "Assets/Resources/NavalV2Fx/HullHit.png",
+      "bytes": 267585,
+      "sha256": "e22c65d8bbb960f9aff01f8c312b5cf7f6488fbbae81e4b83102b46c94b68be2"
+    },
+    {
+      "path": "Assets/Resources/NavalV2Fx/HullHit.png.meta",
+      "bytes": 2946,
+      "sha256": "60b318e626c9179392d550ebbbb3f235707b93db655c5caa404b6487978af6d2"
+    },
+    {
+      "path": "Assets/Resources/NavalV2Fx/ShipWreck.png",
+      "bytes": 295851,
+      "sha256": "aea66cf00078a57791fc4f482cfbdd2f18cf99ad4bdc451e088ad35279cf9719"
+    },
+    {
+      "path": "Assets/Resources/NavalV2Fx/ShipWreck.png.meta",
+      "bytes": 2946,
+      "sha256": "efcd2408c218c937466c02f6a39252cd396ce36a491998858956fba030f71537"
+    },
+    {
+      "path": "Assets/Resources/NavalV2Fx/WaterSplash.png",
+      "bytes": 264210,
+      "sha256": "a5deb93f5cb8ff2a1cab294e91bb393c18efd8bdd6e9bf6fbf36a9b43b70d021"
+    },
+    {
+      "path": "Assets/Resources/NavalV2Fx/WaterSplash.png.meta",
+      "bytes": 2946,
+      "sha256": "59162294f2d44659d7dd0ded8c983b24974fe033b3ca906610897b5f5c58fbda"
+    },
+    {
+      "path": "Assets/Resources/NavalV2Fx/WoodDebris.png",
+      "bytes": 243878,
+      "sha256": "b3cd9e1b519f181031202eb796a7e3588d2ea505d6fde1febbe4c12a0adcbf09"
+    },
+    {
+      "path": "Assets/Resources/NavalV2Fx/WoodDebris.png.meta",
+      "bytes": 2946,
+      "sha256": "26fab5f57c09da088fced6b255fd9c0a5b5f8aeb1880397ecd0f82199652c7b8"
+    },
+    {
+      "path": "Assets/Resources/Ships/Merchant_Atlas_P011.png",
+      "bytes": 2415317,
+      "sha256": "2030d8f128e410c90fc3f870fdced249a9ee6bffc8ec2aa807f7d15340040cba"
+    },
+    {
+      "path": "Assets/Resources/Ships/Merchant_Atlas_P011.png.meta",
+      "bytes": 2946,
+      "sha256": "df95c487108ec6540e98f314117e100d6c349e6a1d8d53001222ad38488749b8"
+    },
+    {
+      "path": "Assets/Resources/Ships/Ship_Bow_Damaged.png",
+      "bytes": 159405,
+      "sha256": "fb5370e9ae398171872e8958081848180bc745a0da830a32cdb50e207612240b"
+    },
+    {
+      "path": "Assets/Resources/Ships/Ship_Bow_Damaged.png.meta",
+      "bytes": 2946,
+      "sha256": "b71e9626d72f9f588414b2af6487176767fe8c1ea81bb404dbeec88adf9dbff7"
+    },
+    {
+      "path": "Assets/Resources/Ships/Ship_Bow_Destroyed.png",
+      "bytes": 161276,
+      "sha256": "c4ff50e6aeb9426a4b645bf5085f754fb671c3fdc215b1fe325a54c733075e7e"
+    },
+    {
+      "path": "Assets/Resources/Ships/Ship_Bow_Destroyed.png.meta",
+      "bytes": 2946,
+      "sha256": "67391a802f0f98b4e882faa77678827e8e137bca5eae8f2286cb5dabb2e6c5b2"
+    },
+    {
+      "path": "Assets/Resources/Ships/Ship_Bow_Intact.png",
+      "bytes": 160592,
+      "sha256": "c77287dcd49f9a995f341b57c23c5c068d39c69a45baccd89ef5b388fbc2892b"
+    },
+    {
+      "path": "Assets/Resources/Ships/Ship_Bow_Intact.png.meta",
+      "bytes": 2946,
+      "sha256": "3e0e98b3478576c98c985fb3addc84febdea4d5189500e744c6d738526019b36"
+    },
+    {
+      "path": "Assets/Resources/Ships/Ship_Middle_Damaged.png",
+      "bytes": 196466,
+      "sha256": "b52132f3090a4b3a538053276d7d42119f6c8b1795832d2d9fadbc2106dda2bb"
+    },
+    {
+      "path": "Assets/Resources/Ships/Ship_Middle_Damaged.png.meta",
+      "bytes": 2946,
+      "sha256": "8440b618e42a7c90e35c92716d8f2c591be5bda00b269bd5d4955f9a0092e699"
+    },
+    {
+      "path": "Assets/Resources/Ships/Ship_Middle_Destroyed.png",
+      "bytes": 195855,
+      "sha256": "687a01ed76d2801697770318f0647b4eaefac39d64529cc4323a763b5fcbcd6b"
+    },
+    {
+      "path": "Assets/Resources/Ships/Ship_Middle_Destroyed.png.meta",
+      "bytes": 2946,
+      "sha256": "c6e18e536df07821ba30e567b8a6b1df7c26c3df470fbd352486d57373f59daa"
+    },
+    {
+      "path": "Assets/Resources/Ships/Ship_Middle_Intact.png",
+      "bytes": 194291,
+      "sha256": "aaac8db45f09af43c2f4ad47e2d90bfaffcf0359731ba72022c170d6c155a818"
+    },
+    {
+      "path": "Assets/Resources/Ships/Ship_Middle_Intact.png.meta",
+      "bytes": 2946,
+      "sha256": "dab48bc7fcc31ad6287c2969fab285dd9dd2dfcd3f521c89f294ef22cf86aa04"
+    },
+    {
+      "path": "Assets/Resources/Ships/Ship_Stern_Damaged.png",
+      "bytes": 166221,
+      "sha256": "114433736b42c89600c9bc899ad273a0f1627ee52d909c8b528cf0b51fdfb9f2"
+    },
+    {
+      "path": "Assets/Resources/Ships/Ship_Stern_Damaged.png.meta",
+      "bytes": 2946,
+      "sha256": "b523992edc796bd8f61e04489d95cb4710b61dde2caf315d08c5948c4db34d29"
+    },
+    {
+      "path": "Assets/Resources/Ships/Ship_Stern_Destroyed.png",
+      "bytes": 161462,
+      "sha256": "0f354b956806fc4c3eca3dfc3cc52fa8e48ee2b1d5d49e555ecc7f758b27dbba"
+    },
+    {
+      "path": "Assets/Resources/Ships/Ship_Stern_Destroyed.png.meta",
+      "bytes": 2946,
+      "sha256": "e298c14e7888a2c96a87d046218112d745dee5bbd95e9df2ec9111e373511fa5"
+    },
+    {
+      "path": "Assets/Resources/Ships/Ship_Stern_Intact.png",
+      "bytes": 167782,
+      "sha256": "3644684f4fb5e8311a9e6783c9319e55da8df266b511eefc048060e818d0df9d"
+    },
+    {
+      "path": "Assets/Resources/Ships/Ship_Stern_Intact.png.meta",
+      "bytes": 2946,
+      "sha256": "e5125028dae12a1b2c9dd3c7369bf41c2aa46143ab79a2e52c40e276c5027ec5"
+    },
+    {
+      "path": "Assets/Scenes/TreasureRoutes.unity",
+      "bytes": 3566,
+      "sha256": "d51785c13903c89912a4e364ef7173c6caa54f34ef83487370a6b3bf2912bcd6"
+    },
+    {
+      "path": "Assets/Scenes/TreasureRoutes.unity.meta",
+      "bytes": 155,
+      "sha256": "bc8489f91ae923ca439af7ffac3ae980c412e782bd6ec2085347dfc7119c74f4"
+    },
+    {
+      "path": "Assets/Scripts/BattleClock.cs",
+      "bytes": 590,
+      "sha256": "2ef3638d5334ba42e6e661b99404201cd539afe2c37b99af33dcb6c5c0d406fd"
+    },
+    {
+      "path": "Assets/Scripts/BattleClock.cs.meta",
+      "bytes": 243,
+      "sha256": "f3491cc22df30ab731c2af8d917ded629b285da06a048b4313514e32501066b7"
+    },
+    {
+      "path": "Assets/Scripts/BattleCommandUI.cs",
+      "bytes": 6114,
+      "sha256": "a83f63a6c5fa2fd55c5997cfba85ab6f56b781e6e69b43e42c59dd80e839b29c"
+    },
+    {
+      "path": "Assets/Scripts/BattleCommandUI.cs.meta",
+      "bytes": 243,
+      "sha256": "eeb616e8629c79d3e469e0f31ef6090336b232993b85bbee38199bb08c2b6b02"
+    },
+    {
+      "path": "Assets/Scripts/BattleDisplay.cs",
+      "bytes": 7929,
+      "sha256": "be4d85529b93d938af3084570b9d266b1104a6cd7bc53c2fd69fdb1197fa5daf"
+    },
+    {
+      "path": "Assets/Scripts/BattleDisplay.cs.meta",
+      "bytes": 243,
+      "sha256": "a3cebb29257930ff024736f3d08ab93ebce76d97618e85feadaeecf978c9f57e"
+    },
+    {
+      "path": "Assets/Scripts/BattleTerrain.cs",
+      "bytes": 3256,
+      "sha256": "c61991b3aeef2c0ea5956f254f05fab2691824f861d38ebbcabecaeb4ba788db"
+    },
+    {
+      "path": "Assets/Scripts/BattleTerrain.cs.meta",
+      "bytes": 243,
+      "sha256": "eb4588afaa6c857a5605cf87b36368f15a5f14ab962ebb3263118025f77cd897"
+    },
+    {
+      "path": "Assets/Scripts/CampaignChallenges.cs",
+      "bytes": 7334,
+      "sha256": "dc33915096c58677acd9ae7ce2b6952aab8605e9b8cada61adb95be6f6c5fbff"
+    },
+    {
+      "path": "Assets/Scripts/CampaignChallenges.cs.meta",
+      "bytes": 243,
+      "sha256": "038c3c70f6bb90df9e89889d9fced7854374bf53c81372bc68c3e13e2ef44dac"
+    },
+    {
+      "path": "Assets/Scripts/CampaignChart.cs",
+      "bytes": 23736,
+      "sha256": "7c2718bc33ab3291d9574422143076beb6854a7907f9d49130a9869bd708ab54"
+    },
+    {
+      "path": "Assets/Scripts/CampaignChart.cs.meta",
+      "bytes": 243,
+      "sha256": "82d56bb44d3b51fdaac49f28d6545b04ea580f05eaf1a86bf26f0e6b85f72fdb"
+    },
+    {
+      "path": "Assets/Scripts/CampaignFlowSmoke.cs",
+      "bytes": 18264,
+      "sha256": "9341759e13c2088818690aa72d7776a125a271b2db4ea0daeb93507f77001c70"
+    },
+    {
+      "path": "Assets/Scripts/CampaignFlowSmoke.cs.meta",
+      "bytes": 243,
+      "sha256": "af244a394532a510f7e42bec97ed172f3c3df1e954538fa4a05bdc7f5a245822"
+    },
+    {
+      "path": "Assets/Scripts/CampaignFlowUI.cs",
+      "bytes": 12645,
+      "sha256": "b7d34d87859c273498c3fc055e6782e02014ef3a5695838fdb4fc80a9568a827"
+    },
+    {
+      "path": "Assets/Scripts/CampaignFlowUI.cs.meta",
+      "bytes": 243,
+      "sha256": "dee1a0dabdc484a2f443b334c158f62d7e6455b5ffaacde5c02674ced4d55073"
+    },
+    {
+      "path": "Assets/Scripts/CampaignSaveStore.cs",
+      "bytes": 12498,
+      "sha256": "34c5364e22c365d2d86112db15950932df34b2b8d98b09ce393bdc51c0564d58"
+    },
+    {
+      "path": "Assets/Scripts/CampaignSaveStore.cs.meta",
+      "bytes": 243,
+      "sha256": "72af06ad97afa1f11620f0e73854122410c3b6c0be436674d75374cf814d459f"
+    },
+    {
+      "path": "Assets/Scripts/CampaignStoryFlow.cs",
+      "bytes": 4441,
+      "sha256": "5499aba769f135b1ce3dd36968c782da973672fb8d1280ec3dd63c3af2b61de8"
+    },
+    {
+      "path": "Assets/Scripts/CampaignStoryFlow.cs.meta",
+      "bytes": 243,
+      "sha256": "367ebe2d6fc8df9d7aba7068f470178df9c72095a2aa90e9309145c07410adc9"
+    },
+    {
+      "path": "Assets/Scripts/CampaignStorySmoke.cs",
+      "bytes": 20025,
+      "sha256": "90a7d06e62af198b2fb90bc321c518450846a6db7d952944772d55ec241c4953"
+    },
+    {
+      "path": "Assets/Scripts/CampaignStorySmoke.cs.meta",
+      "bytes": 243,
+      "sha256": "88bd35bdb29991395aa45eb3dbdb4367ada514af4fd8d798f18528592b32d146"
+    },
+    {
+      "path": "Assets/Scripts/CampaignStoryUI.cs",
+      "bytes": 9744,
+      "sha256": "e45d699b74bd870c30168974dce51deed67d7ea305791db057ae8af802cbd0c5"
+    },
+    {
+      "path": "Assets/Scripts/CampaignStoryUI.cs.meta",
+      "bytes": 243,
+      "sha256": "45e10a3564926478c2937b400e4ab9a8ff656b33cf62593ff970c52ac1d6d99c"
+    },
+    {
+      "path": "Assets/Scripts/ChallengeScenario.cs",
+      "bytes": 1564,
+      "sha256": "3861d6a526eb1f2bbd6f2eeaf1de7de32927ea2c93d1b9dacf40583f67adf12c"
+    },
+    {
+      "path": "Assets/Scripts/ChallengeScenario.cs.meta",
+      "bytes": 243,
+      "sha256": "6eaafe468d8c6141db07ca9c3ff11a073c0101a616d91c22772c75c6e5c5ad7e"
+    },
+    {
+      "path": "Assets/Scripts/ChartReview.cs",
+      "bytes": 2083,
+      "sha256": "a24e63488fe02ccb946617cd2d562234028caab99855dac3cdf28b5167397a74"
+    },
+    {
+      "path": "Assets/Scripts/ChartReview.cs.meta",
+      "bytes": 243,
+      "sha256": "6ec45ac38ecf5ca7cccd785ef406f13d4c8510e34869168cd3cff2db52a42602"
+    },
+    {
+      "path": "Assets/Scripts/CombatPolish.cs",
+      "bytes": 6220,
+      "sha256": "5f4bf03342667aa6d8d6c356cde6f03ed2e078ff5202e441177ece961edb0362"
+    },
+    {
+      "path": "Assets/Scripts/CombatPolish.cs.meta",
+      "bytes": 243,
+      "sha256": "06f4ff5af392e8569ea52190ee3a61d39966902297d7fe9d2579e86c3355bcd2"
+    },
+    {
+      "path": "Assets/Scripts/FirstBattleTutorial.cs",
+      "bytes": 7062,
+      "sha256": "b4ed2c90ef66dfa1978aa39d1eaf7ab800e465c5d573759da05a488a808fd38e"
+    },
+    {
+      "path": "Assets/Scripts/FirstBattleTutorial.cs.meta",
+      "bytes": 243,
+      "sha256": "8f9cd847930092a783342fd2425cc5978af8fdb10e3b3c93bc87cf163ac6fcd9"
+    },
+    {
+      "path": "Assets/Scripts/FleetGrowthUI.cs",
+      "bytes": 30042,
+      "sha256": "4a04e0e3605a3eda6b91c283cf333d2f74c64b0a7398381dc591bc4fed566a33"
+    },
+    {
+      "path": "Assets/Scripts/FleetGrowthUI.cs.meta",
+      "bytes": 243,
+      "sha256": "a89431f2747f05b0970a90f60c925ba3cbf8ae15fca747ed7e65ca999cae1e1f"
+    },
+    {
+      "path": "Assets/Scripts/GrowthModel.cs",
+      "bytes": 10907,
+      "sha256": "c1e942fe47b49cf4cda52ec8ef49cc126ae7a2af4516a0a0bbc65d66df82cd22"
+    },
+    {
+      "path": "Assets/Scripts/GrowthModel.cs.meta",
+      "bytes": 243,
+      "sha256": "f66e6b9d79e5f56cf5121388dc7705f81f08956aec76e9d17e185af60896eaa1"
+    },
+    {
+      "path": "Assets/Scripts/GrowthRuntimeSmoke.cs",
+      "bytes": 17091,
+      "sha256": "a898a5472edfad011cbbc4a64d1ec54549563c22dcb9a59c6dbb3aecb1318f19"
+    },
+    {
+      "path": "Assets/Scripts/GrowthRuntimeSmoke.cs.meta",
+      "bytes": 243,
+      "sha256": "c71177fe52279664f3f8e29bd072e5b339d0ff82754a30a22f66645d2490a03a"
+    },
+    {
+      "path": "Assets/Scripts/HullPresentationSmoke.cs",
+      "bytes": 19827,
+      "sha256": "2ce2ca1191a8818605cf27a83c2a9db9c9ede5e2b08711fddea30a80e4aeaefd"
+    },
+    {
+      "path": "Assets/Scripts/HullPresentationSmoke.cs.meta",
+      "bytes": 243,
+      "sha256": "7fddabb0489c95178601f653ed0134d8877e13183fa5a89cb2662742a5016b80"
+    },
+    {
+      "path": "Assets/Scripts/JourneySmoke.cs",
+      "bytes": 19080,
+      "sha256": "1d825472ebbb810379a4c53fa3c88d0d308e241728ef5407888cf5868106e5cb"
+    },
+    {
+      "path": "Assets/Scripts/JourneySmoke.cs.meta",
+      "bytes": 243,
+      "sha256": "a6a922cb1937932b9cb1104f541336680e59a98c9129620c0bbe7569ecd46842"
+    },
+    {
+      "path": "Assets/Scripts/ManualSaveSlots.cs",
+      "bytes": 7495,
+      "sha256": "1d95c0872f38cf964e123b5b8e38066bd4a34a61153f5f5ff66c7cc96a8a113c"
+    },
+    {
+      "path": "Assets/Scripts/ManualSaveSlots.cs.meta",
+      "bytes": 243,
+      "sha256": "17e31317e1b9892800fc1ed94bc78f4a3d7bc46e09b7a1f82e29deaa36412964"
+    },
+    {
+      "path": "Assets/Scripts/ManualSaveSlotsSmoke.cs",
+      "bytes": 8868,
+      "sha256": "51bc77e7b9abbc699c7ef3d9ac0a5264c8ca4693dda88c8358d4f857158cc23a"
+    },
+    {
+      "path": "Assets/Scripts/ManualSaveSlotsSmoke.cs.meta",
+      "bytes": 243,
+      "sha256": "86476befd41b0d4f95c489931c8b25c80af2bb7184d4f3cc29bf6db8c4e8a515"
+    },
+    {
+      "path": "Assets/Scripts/MerchantPatrol.cs",
+      "bytes": 9316,
+      "sha256": "cae32089f4a70ea7d1977d3ecd9de19d04f9115773230393b0813559cd5943f5"
+    },
+    {
+      "path": "Assets/Scripts/MerchantPatrol.cs.meta",
+      "bytes": 243,
+      "sha256": "eb3c10925a70303636ce3dc486fb42d0e3083def0b805a0142e04f3405d3fcce"
+    },
+    {
+      "path": "Assets/Scripts/NauticalUI.cs",
+      "bytes": 2530,
+      "sha256": "0f4a042da683b1ba2534183b34781475779299940dbfe25b1e74f400c930b2d3"
+    },
+    {
+      "path": "Assets/Scripts/NauticalUI.cs.meta",
+      "bytes": 243,
+      "sha256": "eff63c478b28a2dd0983141c425efe0c81edb8742eaf009e9284ad23e473a8c5"
+    },
+    {
+      "path": "Assets/Scripts/NavalArt.cs",
+      "bytes": 20085,
+      "sha256": "0d5429a4c41242b30a42bf263df362930cddd04ea90e975b3e6a49f11a2a3fd3"
+    },
+    {
+      "path": "Assets/Scripts/NavalArt.cs.meta",
+      "bytes": 243,
+      "sha256": "272a2af129c8ddca1236b345388a8052547bb70ab50f8c2c7a25f11ecc4c3a20"
+    },
+    {
+      "path": "Assets/Scripts/NavalLab.cs",
+      "bytes": 17388,
+      "sha256": "b47febb016ec7fd4eacdf2e3baa27648539a023377c479f09525004da577ffed"
+    },
+    {
+      "path": "Assets/Scripts/NavalLab.cs.meta",
+      "bytes": 243,
+      "sha256": "9b8bba127bd9d6f5593be9435c4d144d067cb9fa9c0eec29be0231f995125da4"
+    },
+    {
+      "path": "Assets/Scripts/NavalModel.cs",
+      "bytes": 41021,
+      "sha256": "37a357b21bdb3afdbebbf26af5fee5365d14eed8f07912ea34bff34b25bd4b67"
+    },
+    {
+      "path": "Assets/Scripts/NavalModel.cs.meta",
+      "bytes": 243,
+      "sha256": "cc26ddff57dcdc013248d14b3a6a12aef62b0d9919b73a62723e60d2ff341664"
+    },
+    {
+      "path": "Assets/Scripts/NavalMusicPlayer.cs",
+      "bytes": 3826,
+      "sha256": "40c8c12e9918f35cf3be5ee0ca32d93ea0d18d727368e68b0a7664f7678e32d2"
+    },
+    {
+      "path": "Assets/Scripts/NavalMusicPlayer.cs.meta",
+      "bytes": 243,
+      "sha256": "c50bfbbef07bcd6837f65ba6d028ff85562cc14161120548fbc54c52c3299502"
+    },
+    {
+      "path": "Assets/Scripts/NavalMusicSmoke.cs",
+      "bytes": 8210,
+      "sha256": "499f4d765b0cd29a67be0b1f5b8e87e4a140743599537f0bb0f4d61cad11660a"
+    },
+    {
+      "path": "Assets/Scripts/NavalMusicSmoke.cs.meta",
+      "bytes": 243,
+      "sha256": "ffe389590be1d46a00835c2aca811d76f772af38124fc921bbc66755ee5aa156"
+    },
+    {
+      "path": "Assets/Scripts/NavalMusicUI.cs",
+      "bytes": 7147,
+      "sha256": "a87e8b8443466847ef8899f76de5c3faf111be2a68c1f5c7d6acc29a455ca9e8"
+    },
+    {
+      "path": "Assets/Scripts/NavalMusicUI.cs.meta",
+      "bytes": 243,
+      "sha256": "ec70acface89a7cccb84ce20b71fd8c03637fbf69f8ee46ac029ac78c436ad9e"
+    },
+    {
+      "path": "Assets/Scripts/NavalPerformance.cs",
+      "bytes": 9214,
+      "sha256": "e2574973e2ea066259cf461fd42763fa6e7ad132adf39df6f2a399500f769275"
+    },
+    {
+      "path": "Assets/Scripts/NavalPerformance.cs.meta",
+      "bytes": 243,
+      "sha256": "5dc2a71bdde4fba5fc007786457deb425d511b12e0440bb54cfd2d0a910854ca"
+    },
+    {
+      "path": "Assets/Scripts/OceanSurface.cs",
+      "bytes": 4150,
+      "sha256": "cdfdbaee34d3d0e1ebfaf0a6b273425c0b16d14aa23b671516cda856fa742ffe"
+    },
+    {
+      "path": "Assets/Scripts/OceanSurface.cs.meta",
+      "bytes": 243,
+      "sha256": "0ac9f2b63b7cecc893c876dd77fa58cf08d89b1b5d7710f1315ea6ba41cd48bc"
+    },
+    {
+      "path": "Assets/Scripts/PortArtUI.cs",
+      "bytes": 5052,
+      "sha256": "5be08f02a2b88cfdea110df860d82ea524341c004ddecaa6bac7b1b9b20910f2"
+    },
+    {
+      "path": "Assets/Scripts/PortArtUI.cs.meta",
+      "bytes": 243,
+      "sha256": "b8a2580cad5f730c530906acc4bfbcdc3beb14580ae20fc2bffd2b59de1084a6"
+    },
+    {
+      "path": "Assets/Scripts/SeaTerrainSmoke.cs",
+      "bytes": 2181,
+      "sha256": "b7e4a35ad2ee876e87d1a47f2f0c801b3313c6aaedc13c7616f374e4f61bc46a"
+    },
+    {
+      "path": "Assets/Scripts/SeaTerrainSmoke.cs.meta",
+      "bytes": 243,
+      "sha256": "4e054cdf03d6bdc38c5d6b0526f770c66e674b39975b73f302100d2182e8f47f"
+    },
+    {
+      "path": "Assets/Scripts/SeaTerrainVisuals.cs",
+      "bytes": 10349,
+      "sha256": "fe2599ea961c024f6d765d25c421ce0a536f4996455b98afec643945d9538379"
+    },
+    {
+      "path": "Assets/Scripts/SeaTerrainVisuals.cs.meta",
+      "bytes": 243,
+      "sha256": "220ebabce757d872ff0b8dea48a4f500b696f58db22334bad7782aeafaf2e95d"
+    },
+    {
+      "path": "Assets/Scripts/ShipPresentation.cs",
+      "bytes": 10729,
+      "sha256": "90d0380d4e43ae39e0d5234ba53befec94fa25bde3d7219e427f7b7a351ec3e8"
+    },
+    {
+      "path": "Assets/Scripts/ShipPresentation.cs.meta",
+      "bytes": 243,
+      "sha256": "f7f0c98c6df62994368005bea12e5108fb18b13896fd3b2d32104141b47b51a6"
+    },
+    {
+      "path": "Assets/Scripts/TreasureGame.cs",
+      "bytes": 49133,
+      "sha256": "68032f1262ed468eaa2bc5ecaac2fbc542f61c6c258f7da1b43b4a8e15f46694"
+    },
+    {
+      "path": "Assets/Scripts/TreasureGame.cs.meta",
+      "bytes": 243,
+      "sha256": "59d97a780f82b5887f88f0636932491befd79ea9086b4d4a70add372bb3a1d3f"
+    },
+    {
+      "path": "Assets/Scripts/TutorialRuntimeSmoke.cs",
+      "bytes": 7028,
+      "sha256": "7dadaedbb4f6b08aeb5465a8646c8748fcecc15fcb6c46117aa130f82d6d5c15"
+    },
+    {
+      "path": "Assets/Scripts/TutorialRuntimeSmoke.cs.meta",
+      "bytes": 243,
+      "sha256": "01341d35effca1c6643e404da05ae1a3f98ebb4f7030779f1a7c50d0e88c2afe"
+    },
+    {
+      "path": "Assets/Scripts/V2NavalCombat.cs",
+      "bytes": 17791,
+      "sha256": "0e4460f04eb42af98096b1535fe4f7dc73a24dde565e389cb2f0e5056293a59d"
+    },
+    {
+      "path": "Assets/Scripts/V2NavalCombat.cs.meta",
+      "bytes": 243,
+      "sha256": "ebc1a5b7433054c1e5c38675c632408bad4ee6bb60ea939952cd663dcb1a6bca"
+    },
+    {
+      "path": "Assets/Scripts/V2NavalVisuals.cs",
+      "bytes": 12294,
+      "sha256": "0ad648297de32b2e976c040bf9a7f2bb9332a9ffda4fdf6031fbd6acadd08e69"
+    },
+    {
+      "path": "Assets/Scripts/V2NavalVisuals.cs.meta",
+      "bytes": 243,
+      "sha256": "cfbb718b4255e7c721573dc5028d3a2db1aa80698e9c463dddea74f7d15f3c4a"
+    },
+    {
+      "path": "Assets/Scripts/VisualReadabilitySmoke.cs",
+      "bytes": 3184,
+      "sha256": "92946a58e5ebd8e6425d64681244bd206e50614aefb8b762f05e1cfdead28885"
+    },
+    {
+      "path": "Assets/Scripts/VisualReadabilitySmoke.cs.meta",
+      "bytes": 243,
+      "sha256": "d68bd8e48b2f77b5859ea2c702142bdbaaa4ddbc25699293ab9304541d7b125f"
+    },
+    {
+      "path": "Packages/manifest.json",
+      "bytes": 215,
+      "sha256": "43e38242ede1322059b87c008aa122016e8a21bc2d3a69b9c89d6d410080248b"
+    },
+    {
+      "path": "Packages/packages-lock.json",
+      "bytes": 793,
+      "sha256": "f145582a608a14e30f5e77d1d070a88b9fa7f9dcfb390918c50bf8c40d49ed44"
+    },
+    {
+      "path": "ProjectSettings/AudioManager.asset",
+      "bytes": 443,
+      "sha256": "9a554916fe138ebcad8443ee9b079363ecc72795c39d0e80f5f7ca99e2c6f5e7"
+    },
+    {
+      "path": "ProjectSettings/ClusterInputManager.asset",
+      "bytes": 114,
+      "sha256": "40e65dd214bf254955d2c8829ca8ce2130fd3510485560ce012e9a1ddd93e623"
+    },
+    {
+      "path": "ProjectSettings/DynamicsManager.asset",
+      "bytes": 1394,
+      "sha256": "62fd35da36080a098d3e9f90cf4af6c655fe582091c33e505b812cf9aa36fee1"
+    },
+    {
+      "path": "ProjectSettings/EditorBuildSettings.asset",
+      "bytes": 260,
+      "sha256": "ea94fc0dc3117241d3e9246b8cdce435eba49afe5f7b734d8ab62475c8bd7812"
+    },
+    {
+      "path": "ProjectSettings/EditorSettings.asset",
+      "bytes": 1502,
+      "sha256": "6f8761b516f06ff2f0373b6310571cf7951f63afb86c56bfd7be832e06a9987b"
+    },
+    {
+      "path": "ProjectSettings/GraphicsSettings.asset",
+      "bytes": 2392,
+      "sha256": "96fbec3a726513347293fb201477836277ade290a0bd7bd473cea90ffe896820"
+    },
+    {
+      "path": "ProjectSettings/InputManager.asset",
+      "bytes": 5816,
+      "sha256": "d0f454ddb880912abcae92e3e12957a7446786ba89e24937e019ff3bbc0d4300"
+    },
+    {
+      "path": "ProjectSettings/MemorySettings.asset",
+      "bytes": 1192,
+      "sha256": "1e8379a461b10ae09f3f696911088c16875d63e87ed5f2d95df9e1892703f9fd"
+    },
+    {
+      "path": "ProjectSettings/NavMeshAreas.asset",
+      "bytes": 1361,
+      "sha256": "7ebbf8f53b8033104e1878b95ca07a28d0954092d81c220f14196a42f651e658"
+    },
+    {
+      "path": "ProjectSettings/Physics2DSettings.asset",
+      "bytes": 1635,
+      "sha256": "531861618163b01648a075414f6e864506ad8fe0a0d4d0096aa1fbbfcd3937dc"
+    },
+    {
+      "path": "ProjectSettings/PresetManager.asset",
+      "bytes": 146,
+      "sha256": "29c125923fe6e29f90190d4fce1c82d660e7051546e2c9d02908d18c9cf2436c"
+    },
+    {
+      "path": "ProjectSettings/ProjectSettings.asset",
+      "bytes": 19695,
+      "sha256": "128b39bca0bc38a69cc7d83b56e06b16defad9e68065d7f66a31c3a292e4b715"
+    },
+    {
+      "path": "ProjectSettings/ProjectVersion.txt",
+      "bytes": 89,
+      "sha256": "831ad29ca739f451f021c4a377e50e99af217e9872f21d6598a61e7206f9f743"
+    },
+    {
+      "path": "ProjectSettings/QualitySettings.asset",
+      "bytes": 9183,
+      "sha256": "944b52d523bcb15b945bc80924b9289f59185ab19bce8a00e99eec345bde6440"
+    },
+    {
+      "path": "ProjectSettings/SceneTemplateSettings.json",
+      "bytes": 3534,
+      "sha256": "5baf593374ad67246277a435d8d0ded7167696eef6e05d2d245670e490625d8c"
+    },
+    {
+      "path": "ProjectSettings/TagManager.asset",
+      "bytes": 378,
+      "sha256": "8e18b1c820e9c09e16bbd1f1b7842e9fb3b0158a0921b0964e0b8fa12c6e2c01"
+    },
+    {
+      "path": "ProjectSettings/TimeManager.asset",
+      "bytes": 202,
+      "sha256": "1a83e54adbbda7c9f4851103a0c6ab7f6448a3343d4ea5b7620452fa08416ecd"
+    },
+    {
+      "path": "ProjectSettings/UnityConnectSettings.asset",
+      "bytes": 1044,
+      "sha256": "5af4c69bb69f1d9dfbbc47b01eb6522e3ea41e672791e080a003c8deacae9ab5"
+    },
+    {
+      "path": "ProjectSettings/VFXManager.asset",
+      "bytes": 465,
+      "sha256": "3f31266c7c1910447586e71b041dabd58d8371715ac3142d3e38ace46121f4ab"
+    },
+    {
+      "path": "ProjectSettings/VersionControlSettings.asset",
+      "bytes": 188,
+      "sha256": "e7bda45bf7a394745fee1316e6c71fa676004d591ad1f3aa247fd3e4ceb86071"
+    },
+    {
+      "path": "docs/history/原源码README_P0.13.md",
+      "bytes": 10270,
+      "sha256": "83a1e7d23f09a5b0e4127d67214d74cee7326a966d52e4c8e401cfa0926d605a"
+    },
+    {
+      "path": "docs/来源与授权/BGM/Kenney-License.txt",
+      "bytes": 482,
+      "sha256": "373b1c880ee6c7a83c1ccf209f251cf45fc9ea9b1f0330844fa7be64a401adc4"
+    },
+    {
+      "path": "docs/来源与授权/BGM/the-buccaneers-haul.html",
+      "bytes": 532121,
+      "sha256": "2b8d1253f68310f1c847fb1cb49eb4bbc63839a4bb33a596662d7114eecd66c1"
+    },
+    {
+      "path": "docs/来源与授权/BGM/the-krakens-pursuit.html",
+      "bytes": 532963,
+      "sha256": "1c5fe0b3c5ba384fa40b67d30735cdce15d1118974c53380fba5a9dcf46ae0a7"
+    },
+    {
+      "path": "docs/来源与授权/BGM/the-medieval-banquet.html",
+      "bytes": 530274,
+      "sha256": "0dde0f724d7807e1b09c873130b4a0d27ee490b95b3878372170966012cf7c2e"
+    },
+    {
+      "path": "docs/策划/P0.15_版本说明.txt",
+      "bytes": 1560,
+      "sha256": "e136ebc9b91efbd57a1725344d7441305d8d7fdf51c49ac35801a2586d2c32ff"
+    },
+    {
+      "path": "docs/策划/珍宝航线_项目策划案.docx",
+      "bytes": 34105,
+      "sha256": "ebfb14f1196ea1f168e6044e6742ae47d9e45c332c5932bd31061a2381ecefd5"
+    },
+    {
+      "path": "docs/策划/珍宝航线_项目策划案.pdf",
+      "bytes": 412249,
+      "sha256": "ef863c97587d26ce843e121fa81c565ee0e7c99a041e93703de6bca63932635f"
+    },
+    {
+      "path": "docs/策划/珍宝航线_项目策划案_V0.4_优化版.docx",
+      "bytes": 31237,
+      "sha256": "dbc90b12983933590dfad50a9aed179dfffd0a49efce9042dd01573ab194f149"
+    },
+    {
+      "path": "美术来源/商船P011.md",
+      "bytes": 4506,
+      "sha256": "7d9862d3c1fa5a93f3a4f88c4e5d1df92eb3db0327706289e71c1391a81ae2fa"
+    }
+  ]
+}
